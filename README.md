@@ -47,6 +47,11 @@ Displayed kanji information (where available):
 - Examples with audio, kunyomi and onyomi
 - Radical with kunyomi and meaning
 
+## License
+
+The [MIT License](./LICENSE) covers the original application code and documentation.
+Third-party code, data, fonts, and artwork follow their own license terms.
+
 ## Credits
 
 - Kanji and decomposition is based on [KanjiVG](https://github.com/KanjiVG/kanjivg), released under the Creative Commons Attribution-Share Alike 3.0 licence.
